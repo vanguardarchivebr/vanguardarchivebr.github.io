@@ -1,3 +1,3 @@
-# Vanguard Archive — Brasil
+# Vanguard Archive Brasil — Site 1.1
 
-Site estático. Abra index.html localmente. Envie os arquivos à raiz do repositório GitHub Pages. Revise as minutas de privacidade e termos antes da publicação. Símbolo geométrico provisório original; nenhuma arte de carta incluída.
+Desenvolvido por Douglas Sales. Envie os arquivos extraídos à raiz do repositório GitHub Pages. Política e termos aprovados pelo responsável; sem revisão jurídica especializada. Símbolo geométrico provisório original. Plugin 2.0.2 ainda planejado.
