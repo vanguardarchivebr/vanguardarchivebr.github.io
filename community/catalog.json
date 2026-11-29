@@ -11,9 +11,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/cardlist/cardsearch/?expansion=220&sort=no&view=text",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/002EN",
@@ -25,9 +26,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/cardlist/cardsearch/?expansion=220&sort=no&view=text",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/003EN",
@@ -39,9 +41,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/cardlist/cardsearch/?expansion=220&sort=no&view=text",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/007EN",
@@ -53,9 +56,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/101EN",
@@ -67,9 +71,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/104EN",
@@ -81,9 +86,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/105EN",
@@ -95,9 +101,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/010EN",
@@ -109,9 +116,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/112EN",
@@ -123,9 +131,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/116EN",
@@ -137,9 +146,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "DZ-BT01/117EN",
@@ -151,9 +161,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "DZ-BT01",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "D-BT03/003EN",
@@ -165,9 +176,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "D-BT03",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "D-BT03/034EN",
@@ -179,9 +191,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "D-BT03",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "D-BT03/078EN",
@@ -193,9 +206,10 @@
       "format": "Standard",
       "language": "EN",
       "edition": "D-BT03",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     },
     {
       "code": "D-BT03/080EN",
@@ -207,10 +221,11 @@
       "format": "Standard",
       "language": "EN",
       "edition": "D-BT03",
-      "verified": true,
+      "verified": false,
       "source": "https://en.cf-vanguard.com/constructed-cup/",
-      "imageVerified": false
+      "imageVerified": false,
+      "verificationStatus": "pending individual official identity audit"
     }
   ],
-  "note": "Identidades verificadas em listas oficiais; habilidades e imagens aguardam validação individual."
+  "note": "Registros preliminares, não exibidos como verificados até auditoria individual."
 }
