@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [community-edition-3.0]
-    paths: ['Admin_Center.html', 'community/**', 'scripts/**', '.github/workflows/validate-cards.yml']
+    paths: ['Admin_Center*.html', 'community/**', 'scripts/**', '.github/workflows/validate-cards.yml']
   pull_request:
-    paths: ['Admin_Center.html', 'community/**', 'scripts/**', '.github/workflows/validate-cards.yml']
+    paths: ['Admin_Center*.html', 'community/**', 'scripts/**', '.github/workflows/validate-cards.yml']
 permissions:
   contents: read
 jobs:
@@ -22,3 +22,4 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/test_admin_web.cjs
+      - run: node scripts/test_admin_web21.cjs
