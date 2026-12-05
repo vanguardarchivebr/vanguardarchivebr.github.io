@@ -6,3 +6,6 @@ Até confirmar licença e acesso autorizado, utilizar links para páginas oficia
 O importador aceita exportação JSON autorizada. Executar primeiro sem --apply.
 Validação estrutural não prova identidade. Os registros iniciais precisam de auditoria individual.
 A atualização automática de fontes externas permanece desativada até confirmação de permissões.
+
+## Fluxo editorial
+`catalog-pending.json` guarda candidatos não verificados; `catalog.json` contém somente registros aprovados. Após auditoria individual e confirmação de direitos, remover o candidato da fila e importar o registro aprovado no mesmo commit. A fila não é exibida pela interface. O CI valida estrutura e duplicidade entre arquivos, não autenticidade. Catálogo vazio é permitido durante preparação.
