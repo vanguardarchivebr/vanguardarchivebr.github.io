@@ -1,5 +1,2 @@
-# Admin Center local
-
-Execute na raiz do repositório: python scripts/admin_center.py (Python com Tkinter).
-Dashboard, busca de cartas por nome/código/nação/arquétipo/edição, importação JSON, auditoria, decisões individuais, edição de associação de arquétipo, exportação de relatório e catálogo revisado, histórico da sessão exportável.
-O painel não altera o catálogo original, não publica no GitHub e não verifica fontes online. A edição de arquétipo passa pelo mesmo fluxo editorial. Para outras alterações de atributos, prepare um lote JSON. O histórico é mantido em memória até exportação. Não é um servidor nem possui autenticação. Revise o catálogo exportado antes de um commit separado. Testes automatizados verificam sintaxe e motor de auditoria; teste visual manual necessário.
+# Admin Center 1.1
+Execute Iniciar_Admin_Center.bat no Windows com Python 3 e Tkinter, ou python scripts/admin_center.py. SQLite local em LOCALAPPDATA/VanguardArchive (ou home). Catálogo inicial do repositório; aprovações exportam JSON e atualizam SQLite. Dashboard gráfico por nação, edição em JSON com identidade fixa, referências oficiais de imagem sem autorização de publicação, histórico persistente, backup JSON e restauração do catálogo com histórico do backup preservado como evento. Não publica no GitHub. Backup não inclui imagens nem fila pendente. Testes de armazenamento e sintaxe, sem homologação visual. Não use o mesmo banco simultaneamente em várias instâncias.
