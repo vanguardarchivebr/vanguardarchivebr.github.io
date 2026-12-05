@@ -12,3 +12,5 @@
 
 ## Rodada 3
 26 registros com nome e código explícitos nas listagens D-BT10, DZ-BT04 e Promo Dark States. Reimpressões mantidas como registros distintos. Taida: guia oficial D-BT03 e D-PR/100EN usam Taida; Constructed Cup usa Taid. Corrigida grafia, divergência preservada. Auditoria histórica restante não concluída. Legalidade atual não verificada.
+
+Complemento: 11 identidades adicionais de D-BT11 e DZ-BT04, incluindo Greedon Masques, Levidras e Providence Disorder, Baromagnes. Total 103 registros, incluindo reimpressões. Fontes: https://en.cf-vanguard.com/cardlist/cardsearch/?expansion=208&s_param=d-Dark+States&sort=no&view=text e https://en.cf-vanguard.com/cardlist/cardsearch/?expansion=229 .
