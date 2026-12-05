@@ -9,3 +9,6 @@ A atualização automática de fontes externas permanece desativada até confirm
 
 ## Fluxo editorial
 `catalog-pending.json` guarda candidatos não verificados; `catalog.json` contém somente registros aprovados. Após auditoria individual e confirmação de direitos, remover o candidato da fila e importar o registro aprovado no mesmo commit. A fila não é exibida pela interface. O CI valida estrutura e duplicidade entre arquivos, não autenticidade. Catálogo vazio é permitido durante preparação.
+
+## Campos ampliados
+Power, Shield, Critical, raça, tipo, resumo editorial de habilidades, lore e frase de impacto são opcionais; ausência não implica zero. Identidade verificada não implica imagem ou legalidade atual verificadas. Importação exige schemaVersion 1 e authorizedExport true como declaração do operador, não prova de licença. Execute sem --apply primeiro.
