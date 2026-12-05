@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [community-edition-3.0]
-    paths: ['community/**', 'scripts/**', '.github/workflows/validate-cards.yml']
+    paths: ['Admin_Center.html', 'community/**', 'scripts/**', '.github/workflows/validate-cards.yml']
   pull_request:
-    paths: ['community/**', 'scripts/**', '.github/workflows/validate-cards.yml']
+    paths: ['Admin_Center.html', 'community/**', 'scripts/**', '.github/workflows/validate-cards.yml']
 permissions:
   contents: read
 jobs:
@@ -18,3 +18,7 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: python scripts/validate_cards.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/test_admin_web.cjs
